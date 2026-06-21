@@ -1,0 +1,48 @@
+/* ── Soluciones colapsables (pymdownx.details) ── */
+
+details.details {
+  margin: 1em 0;
+  border: 1px solid #2ecc71;
+  border-radius: 6px;
+  overflow: hidden;
+  background: #fff;
+}
+
+details.details summary {
+  display: block;
+  cursor: pointer;
+  padding: 0.6em 1em;
+  background: #e8f8f5;
+  color: #1a5276;
+  font-weight: 600;
+  font-size: 0.95em;
+  user-select: none;
+  list-style: none;
+}
+
+details.details summary::-webkit-details-marker {
+  display: none;
+}
+
+details.details summary::before {
+  content: "▶ ";
+  display: inline-block;
+  transition: transform 0.2s;
+  font-size: 0.8em;
+}
+
+details.details[open] summary::before {
+  transform: rotate(90deg);
+}
+
+details.details summary:hover {
+  background: #d0f0ec;
+}
+
+details.details[open] summary {
+  border-bottom: 1px solid #2ecc71;
+}
+
+details.details > :not(summary) {
+  padding: 1em;
+}

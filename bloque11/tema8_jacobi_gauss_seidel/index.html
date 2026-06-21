@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+
+    <title>Tema8 jacobi gauss seidel &mdash; Curso de Matemáticas</title>
+
+    <link rel="shortcut icon" href="../../img/favicon.ico">
+    <link rel="stylesheet" href="../../css/alabaster.css" type="text/css">
+    <link rel="stylesheet" href="../../css/alabaster-overrides.css" type="text/css">
+
+    
+      <link href="../../css/custom.css" rel="stylesheet">
+    
+
+    
+      <script src="../../js/mathjax/tex-mml-chtml.js"></script>
+    
+      <script src="../../js/details-mathjax.js"></script>
+    
+      <script src="../../search/main.js"></script>
+    
+
+    
+
+    <meta name="viewport" content="width=device-width, initial-scale=0.9, maximum-scale=0.9">
+
+    
+  
+</head>
+<body>
+
+  <div class="document">
+    <div class="documentwrapper">
+      <div class="bodywrapper">
+        <div class="body" role="main">
+          
+            <p><a href="../">&larr; Volver al índice</a></p>
+<h1 id="tema-8-jacobi-y-gauss-seidel">Tema 8: Jacobi y Gauss-Seidel<a class="headerlink" href="#tema-8-jacobi-y-gauss-seidel" title="Permanent link">&para;</a></h1>
+<h2 id="81-metodo-de-jacobi">8.1 Método de Jacobi<a class="headerlink" href="#81-metodo-de-jacobi" title="Permanent link">&para;</a></h2>
+<p>Despejamos cada variable y usamos valores de la iteración anterior.</p>
+<p><strong>Ejemplo:</strong> <span class="arithmatex">\(\begin{cases}5x+y=7\\x+4y=5\end{cases}\)</span>. <span class="arithmatex">\(x=(7-y)/5\)</span>, <span class="arithmatex">\(y=(5-x)/4\)</span>.</p>
+<p>Iter1: <span class="arithmatex">\((1.4,1.25)\)</span>. Iter2: <span class="arithmatex">\((1.15,0.9)\)</span>. Iter3: <span class="arithmatex">\((1.22,0.9625)\)</span>. Converge a <span class="arithmatex">\((1,1)\)</span>.</p>
+<hr />
+<h2 id="82-gauss-seidel">8.2 Gauss-Seidel<a class="headerlink" href="#82-gauss-seidel" title="Permanent link">&para;</a></h2>
+<p>Similar pero usa los valores <strong>ya actualizados</strong> en la misma iteración. Converge más rápido.</p>
+<hr />
+<h2 id="83-ejercicios">8.3 Ejercicios<a class="headerlink" href="#83-ejercicios" title="Permanent link">&para;</a></h2>
+<div class="admonition example">
+<p class="admonition-title">Ejercicio 1: Jacobi</p>
+<p><span class="arithmatex">\(4x+y=9\)</span>, <span class="arithmatex">\(x+5y=7\)</span>, 2 iteraciones desde <span class="arithmatex">\((0,0)\)</span>.</p>
+</div>
+<details>
+<summary>Ver solución</summary>
+<p>Iter1: <span class="arithmatex">\((2.25,1.4)\)</span>. Iter2: <span class="arithmatex">\((1.9,0.95)\)</span>.</p>
+</details>
+<div class="admonition example">
+<p class="admonition-title">Ejercicio 2: Gauss-Seidel</p>
+<p>Mismo sistema, 2 iteraciones.</p>
+</div>
+<details>
+<summary>Ver solución</summary>
+<p>Iter1: <span class="arithmatex">\((2.25,0.95)\)</span>. Iter2: <span class="arithmatex">\((2.0125,0.9975)\)</span>. Más rápido.</p>
+</details>
+<div class="admonition example">
+<p class="admonition-title">Ejercicio 3: Convergencia</p>
+<p>¿Qué significa diagonal dominante?</p>
+</div>
+<details>
+<summary>Ver solución</summary>
+<p><span class="arithmatex">\(|a_{ii}|&gt;\sum_{j\neq i}|a_{ij}|\)</span> en cada fila.</p>
+</details>
+<hr />
+<h2 id="resumen-del-tema">Resumen del tema<a class="headerlink" href="#resumen-del-tema" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Jacobi: usa iteración anterior</li>
+<li>Gauss-Seidel: usa valores ya actualizados (más rápido)</li>
+</ul>
+<p><a href="../">Volver al índice</a> | <a href="../tema9_euler/">Siguiente: Euler &rarr;</a></p>
+            
+          
+        </div>
+      </div>
+    </div>
+    <div class="sphinxsidebar" role="navigation" aria-label="main navigation">
+      <div class="sphinxsidebarwrapper">
+        
+          
+            
+  <h1 class="logo"><a href="../..">Curso de Matemáticas</a></h1>
+
+
+
+  <p class="blurb">Plan de estudio autodidacta de matemáticas en 24 meses</p>
+
+          
+            
+
+
+
+<h3>Table Of Contents</h3>
+
+<nav>
+  
+  
+    <ul>
+    
+      <li><a href="#81-metodo-de-jacobi">8.1 Método de Jacobi</a></li>
+      <ul>
+    
+  </ul>
+    
+      <li><a href="#82-gauss-seidel">8.2 Gauss-Seidel</a></li>
+      <ul>
+    
+  </ul>
+    
+      <li><a href="#83-ejercicios">8.3 Ejercicios</a></li>
+      <ul>
+    
+  </ul>
+    
+      <li><a href="#resumen-del-tema">Resumen del tema</a></li>
+      <ul>
+    
+  </ul>
+    
+  </ul>
+  
+
+  
+</nav>
+          
+            
+          
+            <div id="searchbox" style="display: none;" role="search">
+  <h3>Quick search</h3>
+  <form class="search" action="../../search.html" method="get">
+    <input name="q" type="text">
+    <input value="Go" type="submit">
+  </form>
+  <p class="searchtip" style="font-size: 90%">
+    Enter search terms or a module, class or function name.
+  </p>
+</div>
+<script type="text/javascript">
+  document.getElementById("searchbox").style.display = "block";
+</script>
+          
+        
+      </div>
+    </div>
+    <div class="clearer"></div>
+  </div>
+
+  
+    <div class="footer">
+      
+      
+        
+        Powered by <a href="http://www.mkdocs.org">mkdocs 1.6.1</a>
+        &amp; <a href="https://github.com/iamale/mkdocs-alabaster">mkdocs-alabaster</a>
+      
+    </div>
+  
+
+  <!--
+  MkDocs version      : 1.6.1
+  Docs Build Date UTC : 2026-06-21 01:00:34.090672+00:00
+  -->
+</body>
+</html>

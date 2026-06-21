@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+
+    <title>Tema2 biseccion &mdash; Curso de Matemáticas</title>
+
+    <link rel="shortcut icon" href="../../img/favicon.ico">
+    <link rel="stylesheet" href="../../css/alabaster.css" type="text/css">
+    <link rel="stylesheet" href="../../css/alabaster-overrides.css" type="text/css">
+
+    
+      <link href="../../css/custom.css" rel="stylesheet">
+    
+
+    
+      <script src="../../js/mathjax/tex-mml-chtml.js"></script>
+    
+      <script src="../../js/details-mathjax.js"></script>
+    
+      <script src="../../search/main.js"></script>
+    
+
+    
+
+    <meta name="viewport" content="width=device-width, initial-scale=0.9, maximum-scale=0.9">
+
+    
+  
+</head>
+<body>
+
+  <div class="document">
+    <div class="documentwrapper">
+      <div class="bodywrapper">
+        <div class="body" role="main">
+          
+            <p><a href="../">&larr; Volver al índice</a></p>
+<h1 id="tema-2-metodo-de-biseccion">Tema 2: Método de bisección<a class="headerlink" href="#tema-2-metodo-de-biseccion" title="Permanent link">&para;</a></h1>
+<h2 id="21-como-funciona">2.1 ¿Cómo funciona?<a class="headerlink" href="#21-como-funciona" title="Permanent link">&para;</a></h2>
+<p>Si <span class="arithmatex">\(f(a)\)</span> y <span class="arithmatex">\(f(b)\)</span> tienen signos opuestos, hay una raíz en <span class="arithmatex">\([a,b]\)</span>. Dividimos el intervalo a la mitad cada vez.</p>
+<hr />
+<h2 id="22-algoritmo">2.2 Algoritmo<a class="headerlink" href="#22-algoritmo" title="Permanent link">&para;</a></h2>
+<ol>
+<li><span class="arithmatex">\(c=(a+b)/2\)</span></li>
+<li>Si <span class="arithmatex">\(f(a)\cdot f(c)&lt;0\)</span>, la raíz está en <span class="arithmatex">\([a,c]\)</span>; si no, en <span class="arithmatex">\([c,b]\)</span></li>
+<li>Repetir hasta la tolerancia deseada</li>
+</ol>
+<p>El error después de <span class="arithmatex">\(n\)</span> iteraciones es <span class="arithmatex">\(\le(b-a)/2^n\)</span>.</p>
+<hr />
+<h2 id="23-ejercicios">2.3 Ejercicios<a class="headerlink" href="#23-ejercicios" title="Permanent link">&para;</a></h2>
+<div class="admonition example">
+<p class="admonition-title">Ejercicio 1: Bisección</p>
+<p><span class="arithmatex">\(x^3-7\)</span> en <span class="arithmatex">\([1,2]\)</span>, 3 iteraciones.</p>
+</div>
+<details>
+<summary>Ver solución</summary>
+<p>Iter1: <span class="arithmatex">\(c=1.5\)</span>, <span class="arithmatex">\(f=-3.625&lt;0\)</span> → <span class="arithmatex">\([1.5,2]\)</span>.
+Iter2: <span class="arithmatex">\(c=1.75\)</span>, <span class="arithmatex">\(f=-1.641&lt;0\)</span> → <span class="arithmatex">\([1.75,2]\)</span>.
+Iter3: <span class="arithmatex">\(c=1.875\)</span>, <span class="arithmatex">\(f=-0.408&lt;0\)</span>. Raíz≈<span class="arithmatex">\(1.875\)</span>.</p>
+</details>
+<div class="admonition example">
+<p class="admonition-title">Ejercicio 2: Error</p>
+<p><span class="arithmatex">\([1,2]\)</span>, ¿<span class="arithmatex">\(n\)</span> para error <span class="arithmatex">\(&lt;0.001\)</span>?</p>
+</div>
+<details>
+<summary>Ver solución</summary>
+<p><span class="arithmatex">\(1/2^n&lt;0.001\Rightarrow 2^n&gt;1000\Rightarrow n\ge10\)</span>.</p>
+</details>
+<div class="admonition example">
+<p class="admonition-title">Ejercicio 3: Condición</p>
+<p>¿Qué debe cumplir <span class="arithmatex">\(f(a)\cdot f(b)\)</span>?</p>
+</div>
+<details>
+<summary>Ver solución</summary>
+<p><span class="arithmatex">\(f(a)\cdot f(b)&lt;0\)</span> (signos opuestos).</p>
+</details>
+<hr />
+<h2 id="resumen-del-tema">Resumen del tema<a class="headerlink" href="#resumen-del-tema" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Bisección: dividir el intervalo a la mitad</li>
+<li>Error <span class="arithmatex">\(\le(b-a)/2^n\)</span></li>
+<li>Necesita cambio de signo</li>
+</ul>
+<p><a href="../">Volver al índice</a> | <a href="../tema3_newton_raphson/">Siguiente: Newton-Raphson &rarr;</a></p>
+            
+          
+        </div>
+      </div>
+    </div>
+    <div class="sphinxsidebar" role="navigation" aria-label="main navigation">
+      <div class="sphinxsidebarwrapper">
+        
+          
+            
+  <h1 class="logo"><a href="../..">Curso de Matemáticas</a></h1>
+
+
+
+  <p class="blurb">Plan de estudio autodidacta de matemáticas en 24 meses</p>
+
+          
+            
+
+
+
+<h3>Table Of Contents</h3>
+
+<nav>
+  
+  
+    <ul>
+    
+      <li><a href="#21-como-funciona">2.1 ¿Cómo funciona?</a></li>
+      <ul>
+    
+  </ul>
+    
+      <li><a href="#22-algoritmo">2.2 Algoritmo</a></li>
+      <ul>
+    
+  </ul>
+    
+      <li><a href="#23-ejercicios">2.3 Ejercicios</a></li>
+      <ul>
+    
+  </ul>
+    
+      <li><a href="#resumen-del-tema">Resumen del tema</a></li>
+      <ul>
+    
+  </ul>
+    
+  </ul>
+  
+
+  
+</nav>
+          
+            
+          
+            <div id="searchbox" style="display: none;" role="search">
+  <h3>Quick search</h3>
+  <form class="search" action="../../search.html" method="get">
+    <input name="q" type="text">
+    <input value="Go" type="submit">
+  </form>
+  <p class="searchtip" style="font-size: 90%">
+    Enter search terms or a module, class or function name.
+  </p>
+</div>
+<script type="text/javascript">
+  document.getElementById("searchbox").style.display = "block";
+</script>
+          
+        
+      </div>
+    </div>
+    <div class="clearer"></div>
+  </div>
+
+  
+    <div class="footer">
+      
+      
+        
+        Powered by <a href="http://www.mkdocs.org">mkdocs 1.6.1</a>
+        &amp; <a href="https://github.com/iamale/mkdocs-alabaster">mkdocs-alabaster</a>
+      
+    </div>
+  
+
+  <!--
+  MkDocs version      : 1.6.1
+  Docs Build Date UTC : 2026-06-21 01:00:34.086433+00:00
+  -->
+</body>
+</html>

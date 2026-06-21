@@ -1,0 +1,215 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+
+    <title>Tema8 maximos y minimos &mdash; Curso de Matemáticas</title>
+
+    <link rel="shortcut icon" href="../../img/favicon.ico">
+    <link rel="stylesheet" href="../../css/alabaster.css" type="text/css">
+    <link rel="stylesheet" href="../../css/alabaster-overrides.css" type="text/css">
+
+    
+      <link href="../../css/custom.css" rel="stylesheet">
+    
+
+    
+      <script src="../../js/mathjax/tex-mml-chtml.js"></script>
+    
+      <script src="../../js/details-mathjax.js"></script>
+    
+      <script src="../../search/main.js"></script>
+    
+
+    
+
+    <meta name="viewport" content="width=device-width, initial-scale=0.9, maximum-scale=0.9">
+
+    
+  
+</head>
+<body>
+
+  <div class="document">
+    <div class="documentwrapper">
+      <div class="bodywrapper">
+        <div class="body" role="main">
+          
+            <p><a href="../">&larr; Volver al índice</a></p>
+<h1 id="tema-8-maximos-y-minimos-optimizacion">Tema 8: Máximos y mínimos (optimización)<a class="headerlink" href="#tema-8-maximos-y-minimos-optimizacion" title="Permanent link">&para;</a></h1>
+<h2 id="81-puntos-criticos">8.1 Puntos críticos<a class="headerlink" href="#81-puntos-criticos" title="Permanent link">&para;</a></h2>
+<p><span class="arithmatex">\(c\)</span> es punto crítico si <span class="arithmatex">\(f'(c)=0\)</span> o no existe.</p>
+<hr />
+<h2 id="82-criterio-de-la-primera-derivada">8.2 Criterio de la primera derivada<a class="headerlink" href="#82-criterio-de-la-primera-derivada" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th><span class="arithmatex">\(f'\)</span> antes</th>
+<th><span class="arithmatex">\(f'\)</span> después</th>
+<th>Tipo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="arithmatex">\(+\)</span></td>
+<td><span class="arithmatex">\(-\)</span></td>
+<td>Máximo</td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(-\)</span></td>
+<td><span class="arithmatex">\(+\)</span></td>
+<td>Mínimo</td>
+</tr>
+<tr>
+<td>mismo</td>
+<td>mismo</td>
+<td>No extremo</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="83-criterio-de-la-segunda-derivada">8.3 Criterio de la segunda derivada<a class="headerlink" href="#83-criterio-de-la-segunda-derivada" title="Permanent link">&para;</a></h2>
+<p>Si <span class="arithmatex">\(f'(c)=0\)</span>: <span class="arithmatex">\(f''(c)&gt;0\)</span> → mínimo, <span class="arithmatex">\(f''(c)&lt;0\)</span> → máximo.</p>
+<hr />
+<h2 id="84-optimizacion">8.4 Optimización<a class="headerlink" href="#84-optimizacion" title="Permanent link">&para;</a></h2>
+<p><strong>Ejemplo:</strong> perímetro 20 m, área máxima.</p>
+<p><span class="arithmatex">\(2x+2y=20\Rightarrow y=10-x\)</span>. <span class="arithmatex">\(A=x(10-x)=-x^2+10x\)</span>. <span class="arithmatex">\(A'=-2x+10=0\Rightarrow x=5\)</span>. <span class="arithmatex">\(A''=-2&lt;0\)</span> → máximo. Cuadrado <span class="arithmatex">\(5\times5\)</span>, área <span class="arithmatex">\(25\)</span> m².</p>
+<hr />
+<h2 id="85-ejercicios">8.5 Ejercicios<a class="headerlink" href="#85-ejercicios" title="Permanent link">&para;</a></h2>
+<div class="admonition example">
+<p class="admonition-title">Ejercicio 1: Puntos críticos</p>
+<p><span class="arithmatex">\(f(x)=x^3-3x\)</span>.</p>
+</div>
+<details>
+<summary>Ver solución</summary>
+<p><span class="arithmatex">\(f'(x)=3x^2-3=0\Rightarrow x=\pm1\)</span>. <span class="arithmatex">\(f''(1)=6&gt;0\)</span> mínimo, <span class="arithmatex">\(f''(-1)=-6&lt;0\)</span> máximo.</p>
+</details>
+<div class="admonition example">
+<p class="admonition-title">Ejercicio 2: Corral</p>
+<p>100 m de valla junto a un río. Maximizar área.</p>
+</div>
+<details>
+<summary>Ver solución</summary>
+<p><span class="arithmatex">\(2x+y=100\)</span>, <span class="arithmatex">\(A=x(100-2x)\)</span>. <span class="arithmatex">\(x=25\)</span>, <span class="arithmatex">\(y=50\)</span>. Área <span class="arithmatex">\(1250\)</span> m².</p>
+</details>
+<div class="admonition example">
+<p class="admonition-title">Ejercicio 3: Suma de números</p>
+<p>Dos números suman 20. Maximizar producto.</p>
+</div>
+<details>
+<summary>Ver solución</summary>
+<p><span class="arithmatex">\(P=x(20-x)\)</span>, <span class="arithmatex">\(x=10\)</span>. Producto máximo <span class="arithmatex">\(100\)</span>.</p>
+</details>
+<hr />
+<h2 id="resumen-del-tema">Resumen del tema<a class="headerlink" href="#resumen-del-tema" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Puntos críticos: <span class="arithmatex">\(f'(c)=0\)</span></li>
+<li><span class="arithmatex">\(f''&gt;0\)</span> mínimo, <span class="arithmatex">\(f''&lt;0\)</span> máximo</li>
+<li>Optimización: modelar, derivar, clasificar</li>
+</ul>
+<p><a href="../">Volver al índice</a> | <a href="../tema9_concavidad_e_inflexion/">Siguiente: Concavidad &rarr;</a></p>
+            
+          
+        </div>
+      </div>
+    </div>
+    <div class="sphinxsidebar" role="navigation" aria-label="main navigation">
+      <div class="sphinxsidebarwrapper">
+        
+          
+            
+  <h1 class="logo"><a href="../..">Curso de Matemáticas</a></h1>
+
+
+
+  <p class="blurb">Plan de estudio autodidacta de matemáticas en 24 meses</p>
+
+          
+            
+
+
+
+<h3>Table Of Contents</h3>
+
+<nav>
+  
+  
+    <ul>
+    
+      <li><a href="#81-puntos-criticos">8.1 Puntos críticos</a></li>
+      <ul>
+    
+  </ul>
+    
+      <li><a href="#82-criterio-de-la-primera-derivada">8.2 Criterio de la primera derivada</a></li>
+      <ul>
+    
+  </ul>
+    
+      <li><a href="#83-criterio-de-la-segunda-derivada">8.3 Criterio de la segunda derivada</a></li>
+      <ul>
+    
+  </ul>
+    
+      <li><a href="#84-optimizacion">8.4 Optimización</a></li>
+      <ul>
+    
+  </ul>
+    
+      <li><a href="#85-ejercicios">8.5 Ejercicios</a></li>
+      <ul>
+    
+  </ul>
+    
+      <li><a href="#resumen-del-tema">Resumen del tema</a></li>
+      <ul>
+    
+  </ul>
+    
+  </ul>
+  
+
+  
+</nav>
+          
+            
+          
+            <div id="searchbox" style="display: none;" role="search">
+  <h3>Quick search</h3>
+  <form class="search" action="../../search.html" method="get">
+    <input name="q" type="text">
+    <input value="Go" type="submit">
+  </form>
+  <p class="searchtip" style="font-size: 90%">
+    Enter search terms or a module, class or function name.
+  </p>
+</div>
+<script type="text/javascript">
+  document.getElementById("searchbox").style.display = "block";
+</script>
+          
+        
+      </div>
+    </div>
+    <div class="clearer"></div>
+  </div>
+
+  
+    <div class="footer">
+      
+      
+        
+        Powered by <a href="http://www.mkdocs.org">mkdocs 1.6.1</a>
+        &amp; <a href="https://github.com/iamale/mkdocs-alabaster">mkdocs-alabaster</a>
+      
+    </div>
+  
+
+  <!--
+  MkDocs version      : 1.6.1
+  Docs Build Date UTC : 2026-06-21 01:00:34.154442+00:00
+  -->
+</body>
+</html>

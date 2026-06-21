@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+
+    <title>Tema6 trapecio &mdash; Curso de Matemáticas</title>
+
+    <link rel="shortcut icon" href="../../img/favicon.ico">
+    <link rel="stylesheet" href="../../css/alabaster.css" type="text/css">
+    <link rel="stylesheet" href="../../css/alabaster-overrides.css" type="text/css">
+
+    
+      <link href="../../css/custom.css" rel="stylesheet">
+    
+
+    
+      <script src="../../js/mathjax/tex-mml-chtml.js"></script>
+    
+      <script src="../../js/details-mathjax.js"></script>
+    
+      <script src="../../search/main.js"></script>
+    
+
+    
+
+    <meta name="viewport" content="width=device-width, initial-scale=0.9, maximum-scale=0.9">
+
+    
+  
+</head>
+<body>
+
+  <div class="document">
+    <div class="documentwrapper">
+      <div class="bodywrapper">
+        <div class="body" role="main">
+          
+            <p><a href="../">&larr; Volver al índice</a></p>
+<h1 id="tema-6-regla-del-trapecio">Tema 6: Regla del trapecio<a class="headerlink" href="#tema-6-regla-del-trapecio" title="Permanent link">&para;</a></h1>
+<h2 id="61-regla-simple">6.1 Regla simple<a class="headerlink" href="#61-regla-simple" title="Permanent link">&para;</a></h2>
+<div class="arithmatex">\[\int_a^b f(x)dx\approx(b-a)\frac{f(a)+f(b)}{2}\]</div>
+<hr />
+<h2 id="62-regla-compuesta">6.2 Regla compuesta<a class="headerlink" href="#62-regla-compuesta" title="Permanent link">&para;</a></h2>
+<p><span class="arithmatex">\(h=(b-a)/n\)</span>:</p>
+<div class="arithmatex">\[\int_a^b fdx\approx\frac{h}{2}\left[f_0+2\sum_{i=1}^{n-1}f_i+f_n\right]\]</div>
+<p><strong>Ejemplo:</strong> <span class="arithmatex">\(\int_0^1 x^2 dx\)</span> con <span class="arithmatex">\(n=4\)</span>. Aprox<span class="arithmatex">\(=0.34375\)</span> (exacto <span class="arithmatex">\(1/3\approx0.33333\)</span>).</p>
+<hr />
+<h2 id="63-ejercicios">6.3 Ejercicios<a class="headerlink" href="#63-ejercicios" title="Permanent link">&para;</a></h2>
+<div class="admonition example">
+<p class="admonition-title">Ejercicio 1: Simple</p>
+<p><span class="arithmatex">\(\int_0^2 (x+1)dx\)</span> con regla simple.</p>
+</div>
+<details>
+<summary>Ver solución</summary>
+<p><span class="arithmatex">\(4\)</span> (exacto, la función es lineal).</p>
+</details>
+<div class="admonition example">
+<p class="admonition-title">Ejercicio 2: Compuesto</p>
+<p><span class="arithmatex">\(\int_0^2 x^2 dx\)</span> con <span class="arithmatex">\(n=4\)</span>.</p>
+</div>
+<details>
+<summary>Ver solución</summary>
+<p><span class="arithmatex">\(2.75\)</span> (exacto <span class="arithmatex">\(2.667\)</span>).</p>
+</details>
+<div class="admonition example">
+<p class="admonition-title">Ejercicio 3: Mejora</p>
+<p>¿Cómo mejora la precisión al aumentar <span class="arithmatex">\(n\)</span>?</p>
+</div>
+<details>
+<summary>Ver solución</summary>
+<p>Error <span class="arithmatex">\(\propto1/n^2\)</span>.</p>
+</details>
+<hr />
+<h2 id="resumen-del-tema">Resumen del tema<a class="headerlink" href="#resumen-del-tema" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Simple: <span class="arithmatex">\(\frac{b-a}{2}[f(a)+f(b)]\)</span></li>
+<li>Compuesta: <span class="arithmatex">\(\frac{h}{2}[f_0+2\sum f_i+f_n]\)</span></li>
+</ul>
+<p><a href="../">Volver al índice</a> | <a href="../tema7_simpson/">Siguiente: Simpson &rarr;</a></p>
+            
+          
+        </div>
+      </div>
+    </div>
+    <div class="sphinxsidebar" role="navigation" aria-label="main navigation">
+      <div class="sphinxsidebarwrapper">
+        
+          
+            
+  <h1 class="logo"><a href="../..">Curso de Matemáticas</a></h1>
+
+
+
+  <p class="blurb">Plan de estudio autodidacta de matemáticas en 24 meses</p>
+
+          
+            
+
+
+
+<h3>Table Of Contents</h3>
+
+<nav>
+  
+  
+    <ul>
+    
+      <li><a href="#61-regla-simple">6.1 Regla simple</a></li>
+      <ul>
+    
+  </ul>
+    
+      <li><a href="#62-regla-compuesta">6.2 Regla compuesta</a></li>
+      <ul>
+    
+  </ul>
+    
+      <li><a href="#63-ejercicios">6.3 Ejercicios</a></li>
+      <ul>
+    
+  </ul>
+    
+      <li><a href="#resumen-del-tema">Resumen del tema</a></li>
+      <ul>
+    
+  </ul>
+    
+  </ul>
+  
+
+  
+</nav>
+          
+            
+          
+            <div id="searchbox" style="display: none;" role="search">
+  <h3>Quick search</h3>
+  <form class="search" action="../../search.html" method="get">
+    <input name="q" type="text">
+    <input value="Go" type="submit">
+  </form>
+  <p class="searchtip" style="font-size: 90%">
+    Enter search terms or a module, class or function name.
+  </p>
+</div>
+<script type="text/javascript">
+  document.getElementById("searchbox").style.display = "block";
+</script>
+          
+        
+      </div>
+    </div>
+    <div class="clearer"></div>
+  </div>
+
+  
+    <div class="footer">
+      
+      
+        
+        Powered by <a href="http://www.mkdocs.org">mkdocs 1.6.1</a>
+        &amp; <a href="https://github.com/iamale/mkdocs-alabaster">mkdocs-alabaster</a>
+      
+    </div>
+  
+
+  <!--
+  MkDocs version      : 1.6.1
+  Docs Build Date UTC : 2026-06-21 01:00:34.089333+00:00
+  -->
+</body>
+</html>

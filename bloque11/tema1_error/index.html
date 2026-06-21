@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+
+    <title>Tema1 error &mdash; Curso de Matemáticas</title>
+
+    <link rel="shortcut icon" href="../../img/favicon.ico">
+    <link rel="stylesheet" href="../../css/alabaster.css" type="text/css">
+    <link rel="stylesheet" href="../../css/alabaster-overrides.css" type="text/css">
+
+    
+      <link href="../../css/custom.css" rel="stylesheet">
+    
+
+    
+      <script src="../../js/mathjax/tex-mml-chtml.js"></script>
+    
+      <script src="../../js/details-mathjax.js"></script>
+    
+      <script src="../../search/main.js"></script>
+    
+
+    
+
+    <meta name="viewport" content="width=device-width, initial-scale=0.9, maximum-scale=0.9">
+
+    
+  
+</head>
+<body>
+
+  <div class="document">
+    <div class="documentwrapper">
+      <div class="bodywrapper">
+        <div class="body" role="main">
+          
+            <p><a href="../">&larr; Volver al índice</a></p>
+<h1 id="tema-1-error-y-aproximacion-numerica">Tema 1: Error y aproximación numérica<a class="headerlink" href="#tema-1-error-y-aproximacion-numerica" title="Permanent link">&para;</a></h1>
+<h2 id="11-por-que-hay-error">1.1 ¿Por qué hay error?<a class="headerlink" href="#11-por-que-hay-error" title="Permanent link">&para;</a></h2>
+<p>Cuando aproximamos un número (como <span class="arithmatex">\(\pi\approx3.14\)</span>), siempre hay una diferencia entre el valor real y el aproximado. Es importante saber <strong>cuánto nos estamos equivocando</strong>.</p>
+<hr />
+<h2 id="12-error-absoluto-y-relativo">1.2 Error absoluto y relativo<a class="headerlink" href="#12-error-absoluto-y-relativo" title="Permanent link">&para;</a></h2>
+<p><strong>Error absoluto:</strong> <span class="arithmatex">\(E_a=|\text{real}-\text{aprox}|\)</span></p>
+<p><strong>Error relativo:</strong> <span class="arithmatex">\(E_r=\frac{E_a}{|\text{real}|}\)</span> (suele darse en porcentaje)</p>
+<p><strong>Ejemplo:</strong> real=3.1416, aprox=3.14. <span class="arithmatex">\(E_a=0.0016\)</span>, <span class="arithmatex">\(E_r=0.0509\%\)</span>.</p>
+<hr />
+<h2 id="13-cifras-significativas">1.3 Cifras significativas<a class="headerlink" href="#13-cifras-significativas" title="Permanent link">&para;</a></h2>
+<p>Dígitos que transmiten información precisa. 3.1416 tiene 5 cifras significativas. 0.0016 tiene 2.</p>
+<hr />
+<h2 id="14-ejercicios">1.4 Ejercicios<a class="headerlink" href="#14-ejercicios" title="Permanent link">&para;</a></h2>
+<div class="admonition example">
+<p class="admonition-title">Ejercicio 1: Error</p>
+<p>Real=2.71828, aprox=2.71. Error absoluto y relativo.</p>
+</div>
+<details>
+<summary>Ver solución</summary>
+<p><span class="arithmatex">\(E_a=0.00828\)</span>, <span class="arithmatex">\(E_r\approx0.305\%\)</span>.</p>
+</details>
+<div class="admonition example">
+<p class="admonition-title">Ejercicio 2: Cifras</p>
+<p>¿Cifras significativas de 0.00503?</p>
+</div>
+<details>
+<summary>Ver solución</summary>
+<p>3 (5,0,3). Los ceros a la izquierda no cuentan.</p>
+</details>
+<div class="admonition example">
+<p class="admonition-title">Ejercicio 3: Propagación</p>
+<p><span class="arithmatex">\(x=10\pm0.1\)</span>, <span class="arithmatex">\(y=5\pm0.05\)</span>. <span class="arithmatex">\(\Delta(x+y)\)</span>.</p>
+</div>
+<details>
+<summary>Ver solución</summary>
+<p><span class="arithmatex">\(\Delta(x+y)=0.15\)</span>.</p>
+</details>
+<hr />
+<h2 id="resumen-del-tema">Resumen del tema<a class="headerlink" href="#resumen-del-tema" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Error absoluto: <span class="arithmatex">\(|x-\tilde x|\)</span>. Error relativo: <span class="arithmatex">\(|x-\tilde x|/|x|\)</span>.</li>
+</ul>
+<p><a href="../">Volver al índice</a> | <a href="../tema2_biseccion/">Siguiente: Bisección &rarr;</a></p>
+            
+          
+        </div>
+      </div>
+    </div>
+    <div class="sphinxsidebar" role="navigation" aria-label="main navigation">
+      <div class="sphinxsidebarwrapper">
+        
+          
+            
+  <h1 class="logo"><a href="../..">Curso de Matemáticas</a></h1>
+
+
+
+  <p class="blurb">Plan de estudio autodidacta de matemáticas en 24 meses</p>
+
+          
+            
+
+
+
+<h3>Table Of Contents</h3>
+
+<nav>
+  
+  
+    <ul>
+    
+      <li><a href="#11-por-que-hay-error">1.1 ¿Por qué hay error?</a></li>
+      <ul>
+    
+  </ul>
+    
+      <li><a href="#12-error-absoluto-y-relativo">1.2 Error absoluto y relativo</a></li>
+      <ul>
+    
+  </ul>
+    
+      <li><a href="#13-cifras-significativas">1.3 Cifras significativas</a></li>
+      <ul>
+    
+  </ul>
+    
+      <li><a href="#14-ejercicios">1.4 Ejercicios</a></li>
+      <ul>
+    
+  </ul>
+    
+      <li><a href="#resumen-del-tema">Resumen del tema</a></li>
+      <ul>
+    
+  </ul>
+    
+  </ul>
+  
+
+  
+</nav>
+          
+            
+          
+            <div id="searchbox" style="display: none;" role="search">
+  <h3>Quick search</h3>
+  <form class="search" action="../../search.html" method="get">
+    <input name="q" type="text">
+    <input value="Go" type="submit">
+  </form>
+  <p class="searchtip" style="font-size: 90%">
+    Enter search terms or a module, class or function name.
+  </p>
+</div>
+<script type="text/javascript">
+  document.getElementById("searchbox").style.display = "block";
+</script>
+          
+        
+      </div>
+    </div>
+    <div class="clearer"></div>
+  </div>
+
+  
+    <div class="footer">
+      
+      
+        
+        Powered by <a href="http://www.mkdocs.org">mkdocs 1.6.1</a>
+        &amp; <a href="https://github.com/iamale/mkdocs-alabaster">mkdocs-alabaster</a>
+      
+    </div>
+  
+
+  <!--
+  MkDocs version      : 1.6.1
+  Docs Build Date UTC : 2026-06-21 01:00:34.085524+00:00
+  -->
+</body>
+</html>

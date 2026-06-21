@@ -1,0 +1,238 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+
+    <title>Tema7 series &mdash; Curso de Matemáticas</title>
+
+    <link rel="shortcut icon" href="../../img/favicon.ico">
+    <link rel="stylesheet" href="../../css/alabaster.css" type="text/css">
+    <link rel="stylesheet" href="../../css/alabaster-overrides.css" type="text/css">
+
+    
+      <link href="../../css/custom.css" rel="stylesheet">
+    
+
+    
+      <script src="../../js/mathjax/tex-mml-chtml.js"></script>
+    
+      <script src="../../js/details-mathjax.js"></script>
+    
+      <script src="../../search/main.js"></script>
+    
+
+    
+
+    <meta name="viewport" content="width=device-width, initial-scale=0.9, maximum-scale=0.9">
+
+    
+  
+</head>
+<body>
+
+  <div class="document">
+    <div class="documentwrapper">
+      <div class="bodywrapper">
+        <div class="body" role="main">
+          
+            <p><a href="../">&larr; Volver al índice</a></p>
+<h1 id="tema-7-series-de-potencias">Tema 7: Series de potencias<a class="headerlink" href="#tema-7-series-de-potencias" title="Permanent link">&para;</a></h1>
+<h2 id="71-series-de-taylor-en-mathbbc">7.1 Series de Taylor en <span class="arithmatex">\(\mathbb{C}\)</span><a class="headerlink" href="#71-series-de-taylor-en-mathbbc" title="Permanent link">&para;</a></h2>
+<p>Si <span class="arithmatex">\(f(z)\)</span> es <strong>analítica</strong> cerca de <span class="arithmatex">\(z_0\)</span>, se puede escribir como una <strong>serie de Taylor</strong>, igual que en reales:</p>
+<div class="arithmatex">\[f(z) = \sum_{n=0}^\infty \frac{f^{(n)}(z_0)}{n!}(z-z_0)^n\]</div>
+<p><strong>Ejemplo:</strong> <span class="arithmatex">\(e^z = \sum_{n=0}^\infty \frac{z^n}{n!} = 1 + z + \frac{z^2}{2!} + \frac{z^3}{3!} + ...\)</span></p>
+<p>La serie converge para <strong>todo</strong> <span class="arithmatex">\(z\)</span> (radio de convergencia infinito).</p>
+<p><strong>Ejemplo 2:</strong> <span class="arithmatex">\(\frac{1}{1-z} = \sum_{n=0}^\infty z^n\)</span> para <span class="arithmatex">\(|z|&lt;1\)</span> (serie geométrica).</p>
+<hr />
+<h2 id="72-series-de-laurent">7.2 Series de Laurent<a class="headerlink" href="#72-series-de-laurent" title="Permanent link">&para;</a></h2>
+<p>Cuando <span class="arithmatex">\(f(z)\)</span> <strong>no es analítica</strong> en <span class="arithmatex">\(z_0\)</span> (tiene una singularidad), la serie de Taylor no funciona. En su lugar, usamos la <strong>serie de Laurent</strong>, que incluye <strong>potencias negativas</strong>:</p>
+<div class="arithmatex">\[f(z) = \sum_{n=-\infty}^\infty a_n (z-z_0)^n = ... + \frac{a_{-2}}{(z-z_0)^2} + \frac{a_{-1}}{z-z_0} + a_0 + a_1(z-z_0) + ...\]</div>
+<p><strong>Ejemplo:</strong> <span class="arithmatex">\(\frac{1}{z}\)</span> ya está en forma de Laurent centrada en <span class="arithmatex">\(0\)</span>: <span class="arithmatex">\(a_{-1}=1\)</span>, todos los demás coeficientes son <span class="arithmatex">\(0\)</span>.</p>
+<hr />
+<h2 id="73-singularidades">7.3 Singularidades<a class="headerlink" href="#73-singularidades" title="Permanent link">&para;</a></h2>
+<p>Los puntos donde <span class="arithmatex">\(f\)</span> no es analítica se llaman <strong>singularidades</strong>:</p>
+<ul>
+<li><strong>Evitable:</strong> límite existe (ej: <span class="arithmatex">\(\frac{\sin z}{z}\)</span> en <span class="arithmatex">\(z=0\)</span>, límite <span class="arithmatex">\(=1\)</span>)</li>
+<li><strong>Polo:</strong> <span class="arithmatex">\(f(z)\to\infty\)</span> (ej: <span class="arithmatex">\(\frac{1}{z}\)</span> en <span class="arithmatex">\(z=0\)</span>)</li>
+<li><strong>Esencial:</strong> comportamiento caótico (ej: <span class="arithmatex">\(e^{1/z}\)</span> en <span class="arithmatex">\(z=0\)</span>)</li>
+</ul>
+<hr />
+<h2 id="74-ejercicios">7.4 Ejercicios<a class="headerlink" href="#74-ejercicios" title="Permanent link">&para;</a></h2>
+<div class="admonition example">
+<p class="admonition-title">Ejercicio 1: Serie de Taylor de <span class="arithmatex">\(\sin z\)</span></p>
+<p>Desarrollá <span class="arithmatex">\(\sin z\)</span> alrededor de <span class="arithmatex">\(0\)</span>.</p>
+</div>
+<details>
+<summary>Ver solución</summary>
+<p><span class="arithmatex">\(\sin z = z - \frac{z^3}{3!} + \frac{z^5}{5!} - \frac{z^7}{7!} + ...\)</span> (solo términos impares).</p>
+</details>
+<div class="admonition example">
+<p class="admonition-title">Ejercicio 2: Radio de convergencia</p>
+<p><span class="arithmatex">\(\sum_{n=0}^\infty z^n\)</span> ¿converge para qué <span class="arithmatex">\(z\)</span>?</p>
+</div>
+<details>
+<summary>Ver solución</summary>
+<p>Serie geométrica. Converge para <span class="arithmatex">\(|z|&lt;1\)</span> y <span class="arithmatex">\(\sum_{n=0}^\infty z^n = \frac{1}{1-z}\)</span>.</p>
+</details>
+<div class="admonition example">
+<p class="admonition-title">Ejercicio 3: Singularidad de <span class="arithmatex">\(\frac{1}{z^2}\)</span></p>
+<p>¿Qué tipo de singularidad tiene <span class="arithmatex">\(\frac{1}{z^2}\)</span> en <span class="arithmatex">\(z=0\)</span>?</p>
+</div>
+<details>
+<summary>Ver solución</summary>
+<p>Polo de orden 2 (<span class="arithmatex">\(f(z)\to\infty\)</span> cuando <span class="arithmatex">\(z\to0\)</span>).</p>
+</details>
+<div class="admonition example">
+<p class="admonition-title">Ejercicio 4: Serie de Laurent</p>
+<p>Expandí <span class="arithmatex">\(\frac{1}{z-1}\)</span> alrededor de <span class="arithmatex">\(z=1\)</span>.</p>
+</div>
+<details>
+<summary>Ver solución</summary>
+<p>Ya está en forma de Laurent: <span class="arithmatex">\(\frac{1}{z-1}\)</span> con <span class="arithmatex">\(a_{-1}=1\)</span>, centrada en <span class="arithmatex">\(z=1\)</span>.</p>
+</details>
+<div class="admonition example">
+<p class="admonition-title">Ejercicio 5: Singularidad evitable</p>
+<p><span class="arithmatex">\(\frac{\sin z}{z}\)</span> en <span class="arithmatex">\(z=0\)</span>.</p>
+</div>
+<details>
+<summary>Ver solución</summary>
+<p><span class="arithmatex">\(\lim_{z\to0}\frac{\sin z}{z}=1\)</span>. Como el límite existe, es una singularidad evitable.</p>
+</details>
+<div class="admonition example">
+<p class="admonition-title">Ejercicio 6: Singularidad esencial</p>
+<p><span class="arithmatex">\(e^{1/z}\)</span> en <span class="arithmatex">\(z=0\)</span>.</p>
+</div>
+<details>
+<summary>Ver solución</summary>
+<p>Por reales positivos <span class="arithmatex">\(e^{1/x}\to\infty\)</span>, por negativos <span class="arithmatex">\(e^{-1/x}\to0\)</span>. No existe límite. Es esencial.</p>
+</details>
+<div class="admonition example">
+<p class="admonition-title">Ejercicio 7: <span class="arithmatex">\(\frac{1}{1+z}\)</span></p>
+<p>Serie alrededor de <span class="arithmatex">\(z=0\)</span> y radio de convergencia.</p>
+</div>
+<details>
+<summary>Ver solución</summary>
+<p><span class="arithmatex">\(\frac{1}{1+z} = \sum_{n=0}^\infty (-z)^n = \sum_{n=0}^\infty (-1)^n z^n\)</span>, converge para <span class="arithmatex">\(|z|&lt;1\)</span>.</p>
+</details>
+<p>!!! example "Ejercicio 8: <span class="arithmatex">\(\frac{1}{(z-1)^2}\)</span>
+    Singularidad en <span class="arithmatex">\(z=1\)</span>.</p>
+<details>
+<summary>Ver solución</summary>
+<p>Polo de orden 2 (la función tiende a <span class="arithmatex">\(\infty\)</span> cuando <span class="arithmatex">\(z\to1\)</span>).</p>
+</details>
+<div class="admonition example">
+<p class="admonition-title">Ejercicio 9: Serie de <span class="arithmatex">\(e^{2z}\)</span></p>
+<p>Serie de Taylor de <span class="arithmatex">\(e^{2z}\)</span> alrededor de <span class="arithmatex">\(0\)</span>.</p>
+</div>
+<details>
+<summary>Ver solución</summary>
+<p><span class="arithmatex">\(e^{2z} = \sum_{n=0}^\infty \frac{(2z)^n}{n!} = \sum_{n=0}^\infty \frac{2^n}{n!}z^n\)</span>. Converge para todo <span class="arithmatex">\(z\)</span>.</p>
+</details>
+<hr />
+<h2 id="resumen-del-tema">Resumen del tema<a class="headerlink" href="#resumen-del-tema" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Taylor:</strong> <span class="arithmatex">\(f(z)=\sum_{n=0}^\infty a_n(z-z_0)^n\)</span> (función analítica)</li>
+<li><strong>Laurent:</strong> incluye potencias negativas (cerca de singularidades)</li>
+<li>Singularidades: <strong>evitables</strong> (límite existe), <strong>polos</strong> (tiende a <span class="arithmatex">\(\infty\)</span>), <strong>esenciales</strong> (caóticas)</li>
+</ul>
+<p><a href="../">Volver al índice</a> | <a href="../tema8_residuo/">Siguiente: Teorema del residuo &rarr;</a></p>
+            
+          
+        </div>
+      </div>
+    </div>
+    <div class="sphinxsidebar" role="navigation" aria-label="main navigation">
+      <div class="sphinxsidebarwrapper">
+        
+          
+            
+  <h1 class="logo"><a href="../..">Curso de Matemáticas</a></h1>
+
+
+
+  <p class="blurb">Plan de estudio autodidacta de matemáticas en 24 meses</p>
+
+          
+            
+
+
+
+<h3>Table Of Contents</h3>
+
+<nav>
+  
+  
+    <ul>
+    
+      <li><a href="#71-series-de-taylor-en-mathbbc">7.1 Series de Taylor en \(\mathbb{C}\)</a></li>
+      <ul>
+    
+  </ul>
+    
+      <li><a href="#72-series-de-laurent">7.2 Series de Laurent</a></li>
+      <ul>
+    
+  </ul>
+    
+      <li><a href="#73-singularidades">7.3 Singularidades</a></li>
+      <ul>
+    
+  </ul>
+    
+      <li><a href="#74-ejercicios">7.4 Ejercicios</a></li>
+      <ul>
+    
+  </ul>
+    
+      <li><a href="#resumen-del-tema">Resumen del tema</a></li>
+      <ul>
+    
+  </ul>
+    
+  </ul>
+  
+
+  
+</nav>
+          
+            
+          
+            <div id="searchbox" style="display: none;" role="search">
+  <h3>Quick search</h3>
+  <form class="search" action="../../search.html" method="get">
+    <input name="q" type="text">
+    <input value="Go" type="submit">
+  </form>
+  <p class="searchtip" style="font-size: 90%">
+    Enter search terms or a module, class or function name.
+  </p>
+</div>
+<script type="text/javascript">
+  document.getElementById("searchbox").style.display = "block";
+</script>
+          
+        
+      </div>
+    </div>
+    <div class="clearer"></div>
+  </div>
+
+  
+    <div class="footer">
+      
+      
+        
+        Powered by <a href="http://www.mkdocs.org">mkdocs 1.6.1</a>
+        &amp; <a href="https://github.com/iamale/mkdocs-alabaster">mkdocs-alabaster</a>
+      
+    </div>
+  
+
+  <!--
+  MkDocs version      : 1.6.1
+  Docs Build Date UTC : 2026-06-21 01:00:34.104116+00:00
+  -->
+</body>
+</html>

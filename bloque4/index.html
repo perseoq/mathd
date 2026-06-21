@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+
+    <title>Bloque 4: Geometría analítica &mdash; Curso de Matemáticas</title>
+
+    <link rel="shortcut icon" href="../img/favicon.ico">
+    <link rel="stylesheet" href="../css/alabaster.css" type="text/css">
+    <link rel="stylesheet" href="../css/alabaster-overrides.css" type="text/css">
+
+    
+      <link href="../css/custom.css" rel="stylesheet">
+    
+
+    
+      <script src="../js/mathjax/tex-mml-chtml.js"></script>
+    
+      <script src="../js/details-mathjax.js"></script>
+    
+      <script src="../search/main.js"></script>
+    
+
+    
+
+    <meta name="viewport" content="width=device-width, initial-scale=0.9, maximum-scale=0.9">
+
+    
+  
+</head>
+<body>
+
+  <div class="document">
+    <div class="documentwrapper">
+      <div class="bodywrapper">
+        <div class="body" role="main">
+          
+            <h1 id="bloque-4-geometria-analitica">Bloque 4: Geometría analítica<a class="headerlink" href="#bloque-4-geometria-analitica" title="Permanent link">&para;</a></h1>
+<blockquote>
+<p><strong>Nivel:</strong> Principiante-intermedio<br />
+<strong>Requisitos:</strong> Bloques 1-3 (Álgebra, funciones básicas)</p>
+</blockquote>
+<h2 id="de-que-se-trata-este-bloque">¿De qué se trata este bloque?<a class="headerlink" href="#de-que-se-trata-este-bloque" title="Permanent link">&para;</a></h2>
+<p>Imaginá que tenés un mapa y querés calcular la distancia exacta entre dos puntos. O querés encontrar la ecuación de una línea recta que pasa por dos ciudades. O describir matemáticamente la órbita de un satélite. Todo eso se puede hacer gracias a la <strong>geometría analítica</strong>.</p>
+<p>La geometría analítica es la rama de las matemáticas que <strong>une el álgebra con la geometría</strong>. En lugar de dibujar figuras y medir con regla (como se hacía en la antigüedad), ahora usamos <strong>ecuaciones</strong> para describir rectas, circunferencias, parábolas, elipses e hipérbolas.</p>
+<p>Fue inventada por el matemático francés <strong>René Descartes</strong> en el siglo XVII. La idea revolucionaria fue simple pero poderosa: asignar <strong>coordenadas</strong> a los puntos del plano y usar <strong>ecuaciones</strong> para representar figuras.</p>
+<p><strong>¿Para qué sirve en la vida real?</strong>
+- <strong>GPS y mapas:</strong> para calcular distancias entre coordenadas geográficas
+- <strong>Arquitectura e ingeniería:</strong> para diseñar puentes, arcos y estructuras curvas
+- <strong>Astronomía:</strong> las órbitas de los planetas son elipses
+- <strong>Antenas y telescopios:</strong> las antenas parabólicas tienen forma de parábola
+- <strong>Videojuegos y gráficos:</strong> para representar movimientos y trayectorias</p>
+<hr />
+<h2 id="temario">Temario<a class="headerlink" href="#temario" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Tema</th>
+<th>¿Qué vas a aprender?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><a href="tema1_coordenadas/">Sistema de coordenadas y distancia</a></td>
+<td>Cómo ubicar puntos en el plano, calcular distancias y encontrar puntos medios.</td>
+</tr>
+<tr>
+<td>2</td>
+<td><a href="tema2_recta/">La recta</a></td>
+<td>Cómo describir una recta con ecuaciones, pendientes, paralelismo y perpendicularidad.</td>
+</tr>
+<tr>
+<td>3</td>
+<td><a href="tema3_circunferencia/">La circunferencia</a></td>
+<td>Cómo escribir y reconocer la ecuación de una circunferencia.</td>
+</tr>
+<tr>
+<td>4</td>
+<td><a href="tema4_parabola/">La parábola</a></td>
+<td>Cómo describir curvas parabólicas y sus elementos.</td>
+</tr>
+<tr>
+<td>5</td>
+<td><a href="tema5_elipse/">La elipse</a></td>
+<td>Cómo describir óvalos y sus elementos (focos, ejes, excentricidad).</td>
+</tr>
+<tr>
+<td>6</td>
+<td><a href="tema6_hiperbola/">La hipérbola</a></td>
+<td>Cómo describir curvas con dos ramas y sus asíntotas.</td>
+</tr>
+<tr>
+<td>7</td>
+<td><a href="tema7_ecuacion_general/">Ecuación general de 2do grado</a></td>
+<td>Cómo identificar qué tipo de cónica es a partir de su ecuación.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="tarea-minima-5-minutos">Tarea mínima (5 minutos)<a class="headerlink" href="#tarea-minima-5-minutos" title="Permanent link">&para;</a></h2>
+<p>Calculá la distancia entre <span class="arithmatex">\((-2,3)\)</span> y <span class="arithmatex">\((4,-1)\)</span>.</p>
+<details>
+<summary>Ver solución</summary>
+<p><strong>Paso a paso:</strong></p>
+<ol>
+<li>Identificamos las coordenadas: <span class="arithmatex">\((x_1,y_1)=(-2,3)\)</span> y <span class="arithmatex">\((x_2,y_2)=(4,-1)\)</span>.</li>
+<li>Recordamos la fórmula de distancia entre dos puntos:
+   $<span class="arithmatex">\(d = \sqrt{(x_2-x_1)^2 + (y_2-y_1)^2}\)</span>$</li>
+<li>Reemplazamos los valores:
+   $<span class="arithmatex">\(d = \sqrt{(4-(-2))^2 + (-1-3)^2} = \sqrt{(6)^2 + (-4)^2}\)</span>$</li>
+<li>Calculamos los cuadrados: <span class="arithmatex">\(6^2 = 36\)</span>, <span class="arithmatex">\((-4)^2 = 16\)</span>.</li>
+<li>Sumamos: <span class="arithmatex">\(36 + 16 = 52\)</span>.</li>
+<li>Sacamos raíz cuadrada: <span class="arithmatex">\(\sqrt{52} = \sqrt{4 \cdot 13} = 2\sqrt{13} \approx 7.21\)</span>.</li>
+</ol>
+</details>
+<hr />
+<p><a href="tema1_coordenadas/">Siguiente: Sistema de coordenadas y distancia &rarr;</a></p>
+            
+          
+        </div>
+      </div>
+    </div>
+    <div class="sphinxsidebar" role="navigation" aria-label="main navigation">
+      <div class="sphinxsidebarwrapper">
+        
+          
+            
+  <h1 class="logo"><a href="..">Curso de Matemáticas</a></h1>
+
+
+
+  <p class="blurb">Plan de estudio autodidacta de matemáticas en 24 meses</p>
+
+          
+            
+
+
+
+<h3>Table Of Contents</h3>
+
+<nav>
+  
+  
+    <ul>
+    
+      <li><a href="#de-que-se-trata-este-bloque">¿De qué se trata este bloque?</a></li>
+      <ul>
+    
+  </ul>
+    
+      <li><a href="#temario">Temario</a></li>
+      <ul>
+    
+  </ul>
+    
+      <li><a href="#tarea-minima-5-minutos">Tarea mínima (5 minutos)</a></li>
+      <ul>
+    
+  </ul>
+    
+  </ul>
+  
+
+  
+</nav>
+          
+            
+          
+            <div id="searchbox" style="display: none;" role="search">
+  <h3>Quick search</h3>
+  <form class="search" action="../search.html" method="get">
+    <input name="q" type="text">
+    <input value="Go" type="submit">
+  </form>
+  <p class="searchtip" style="font-size: 90%">
+    Enter search terms or a module, class or function name.
+  </p>
+</div>
+<script type="text/javascript">
+  document.getElementById("searchbox").style.display = "block";
+</script>
+          
+        
+      </div>
+    </div>
+    <div class="clearer"></div>
+  </div>
+
+  
+    <div class="footer">
+      
+      
+        
+        Powered by <a href="http://www.mkdocs.org">mkdocs 1.6.1</a>
+        &amp; <a href="https://github.com/iamale/mkdocs-alabaster">mkdocs-alabaster</a>
+      
+    </div>
+  
+
+  <!--
+  MkDocs version      : 1.6.1
+  Docs Build Date UTC : 2026-06-21 01:00:34.132926+00:00
+  -->
+</body>
+</html>

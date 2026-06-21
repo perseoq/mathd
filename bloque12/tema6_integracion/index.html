@@ -1,0 +1,243 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+
+    <title>Tema6 integracion &mdash; Curso de Matemáticas</title>
+
+    <link rel="shortcut icon" href="../../img/favicon.ico">
+    <link rel="stylesheet" href="../../css/alabaster.css" type="text/css">
+    <link rel="stylesheet" href="../../css/alabaster-overrides.css" type="text/css">
+
+    
+      <link href="../../css/custom.css" rel="stylesheet">
+    
+
+    
+      <script src="../../js/mathjax/tex-mml-chtml.js"></script>
+    
+      <script src="../../js/details-mathjax.js"></script>
+    
+      <script src="../../search/main.js"></script>
+    
+
+    
+
+    <meta name="viewport" content="width=device-width, initial-scale=0.9, maximum-scale=0.9">
+
+    
+  
+</head>
+<body>
+
+  <div class="document">
+    <div class="documentwrapper">
+      <div class="bodywrapper">
+        <div class="body" role="main">
+          
+            <p><a href="../">&larr; Volver al índice</a></p>
+<h1 id="tema-6-integracion-en-mathbbc">Tema 6: Integración en <span class="arithmatex">\(\mathbb{C}\)</span><a class="headerlink" href="#tema-6-integracion-en-mathbbc" title="Permanent link">&para;</a></h1>
+<h2 id="61-integral-de-linea-en-el-plano-complejo">6.1 Integral de línea en el plano complejo<a class="headerlink" href="#61-integral-de-linea-en-el-plano-complejo" title="Permanent link">&para;</a></h2>
+<p>Así como en reales integramos sobre un intervalo <span class="arithmatex">\([a,b]\)</span>, en complejo integramos sobre una <strong>curva</strong> <span class="arithmatex">\(C\)</span> en el plano. Si la curva está parametrizada por <span class="arithmatex">\(z(t)=x(t)+iy(t)\)</span> con <span class="arithmatex">\(a\le t\le b\)</span>:</p>
+<div class="arithmatex">\[\int_C f(z) dz = \int_a^b f(z(t)) \cdot z'(t) \, dt\]</div>
+<p><strong>Ejemplo paso a paso:</strong> <span class="arithmatex">\(\int_0^1 (1+it)^2 dt\)</span>.</p>
+<p><strong>Paso 1:</strong> Desarrollamos <span class="arithmatex">\((1+it)^2 = 1 + 2it + i^2t^2 = 1 + 2it - t^2\)</span>.</p>
+<p><strong>Paso 2:</strong> Integramos término a término:
+<span class="arithmatex">\(\int_0^1 (1-t^2) dt + i\int_0^1 2t dt\)</span></p>
+<p><strong>Paso 3:</strong> <span class="arithmatex">\([t-\frac{t^3}{3}]_0^1 + i[t^2]_0^1 = (1-\frac13) + i(1) = \frac23 + i\)</span>.</p>
+<hr />
+<h2 id="62-teorema-de-cauchy">6.2 Teorema de Cauchy<a class="headerlink" href="#62-teorema-de-cauchy" title="Permanent link">&para;</a></h2>
+<p><strong>Si <span class="arithmatex">\(f\)</span> es analítica en una región <span class="arithmatex">\(D\)</span> y <span class="arithmatex">\(C\)</span> es una curva cerrada dentro de <span class="arithmatex">\(D\)</span>:</strong></p>
+<div class="arithmatex">\[\oint_C f(z) dz = 0\]</div>
+<p>Esto es <strong>muy importante</strong>: la integral de una función analítica sobre cualquier curva cerrada es cero. No importa la forma de la curva, solo importa que <span class="arithmatex">\(f\)</span> sea analítica adentro.</p>
+<p><strong>Ejemplo:</strong> <span class="arithmatex">\(\oint_C z^2 dz = 0\)</span> para cualquier curva cerrada <span class="arithmatex">\(C\)</span>, porque <span class="arithmatex">\(z^2\)</span> es analítica en todo <span class="arithmatex">\(\mathbb{C}\)</span>.</p>
+<hr />
+<h2 id="63-formula-integral-de-cauchy">6.3 Fórmula integral de Cauchy<a class="headerlink" href="#63-formula-integral-de-cauchy" title="Permanent link">&para;</a></h2>
+<p>Si <span class="arithmatex">\(f\)</span> es analítica en <span class="arithmatex">\(D\)</span> y <span class="arithmatex">\(C\)</span> es una curva cerrada que encierra un punto <span class="arithmatex">\(z_0\)</span>:</p>
+<div class="arithmatex">\[\oint_C \frac{f(z)}{z-z_0} dz = 2\pi i \, f(z_0)\]</div>
+<p><strong>¿Por qué es importante?</strong> Permite calcular integrales de línea simplemente <strong>evaluando la función</strong> en un punto.</p>
+<p><strong>Ejemplo:</strong> <span class="arithmatex">\(\oint_C \frac{1}{z} dz\)</span> con <span class="arithmatex">\(C\)</span> el círculo <span class="arithmatex">\(|z|=1\)</span>.</p>
+<p>Aquí <span class="arithmatex">\(f(z)=1\)</span>, <span class="arithmatex">\(z_0=0\)</span>. Por la fórmula: <span class="arithmatex">\(\oint_C \frac{1}{z} dz = 2\pi i \cdot f(0) = 2\pi i \cdot 1 = 2\pi i\)</span>.</p>
+<hr />
+<h2 id="64-ejercicios">6.4 Ejercicios<a class="headerlink" href="#64-ejercicios" title="Permanent link">&para;</a></h2>
+<div class="admonition example">
+<p class="admonition-title">Ejercicio 1: Integral simple</p>
+<p><span class="arithmatex">\(\int_0^1 (1+it)^2 dt\)</span>.</p>
+</div>
+<details>
+<summary>Ver solución</summary>
+<p><span class="arithmatex">\((1+it)^2 = 1+2it-t^2\)</span>. <span class="arithmatex">\(\int_0^1 (1-t^2)dt + i\int_0^1 2t dt = \frac23 + i\)</span>.</p>
+</details>
+<div class="admonition example">
+<p class="admonition-title">Ejercicio 2: Teorema de Cauchy</p>
+<p><span class="arithmatex">\(\oint_C z^3 dz\)</span>, <span class="arithmatex">\(C\)</span> cualquier curva cerrada.</p>
+</div>
+<details>
+<summary>Ver solución</summary>
+<p><span class="arithmatex">\(z^3\)</span> es analítica en todo <span class="arithmatex">\(\mathbb{C}\)</span>, por lo tanto <span class="arithmatex">\(\oint_C z^3 dz = 0\)</span>.</p>
+</details>
+<div class="admonition example">
+<p class="admonition-title">Ejercicio 3: Fórmula integral</p>
+<p><span class="arithmatex">\(\oint_C \frac{1}{z} dz\)</span> con <span class="arithmatex">\(C\)</span> el círculo <span class="arithmatex">\(|z|=1\)</span>.</p>
+</div>
+<details>
+<summary>Ver solución</summary>
+<p><span class="arithmatex">\(f(z)=1\)</span>, <span class="arithmatex">\(z_0=0\)</span> (dentro de <span class="arithmatex">\(C\)</span>). <span class="arithmatex">\(\oint = 2\pi i \cdot 1 = 2\pi i\)</span>.</p>
+</details>
+<div class="admonition example">
+<p class="admonition-title">Ejercicio 4: Fórmula con <span class="arithmatex">\(f(z)=z\)</span></p>
+<p><span class="arithmatex">\(\oint_C \frac{z}{z-2} dz\)</span> con <span class="arithmatex">\(C\)</span> el círculo <span class="arithmatex">\(|z|=3\)</span>.</p>
+</div>
+<details>
+<summary>Ver solución</summary>
+<p><span class="arithmatex">\(f(z)=z\)</span>, <span class="arithmatex">\(z_0=2\)</span> (dentro de <span class="arithmatex">\(|z|=3\)</span>). <span class="arithmatex">\(\oint = 2\pi i \cdot f(2) = 2\pi i \cdot 2 = 4\pi i\)</span>.</p>
+</details>
+<div class="admonition example">
+<p class="admonition-title">Ejercicio 5: Por parametrización</p>
+<p><span class="arithmatex">\(\oint_C \overline{z} dz\)</span> con <span class="arithmatex">\(C\)</span> el círculo <span class="arithmatex">\(|z|=1\)</span>.</p>
+</div>
+<details>
+<summary>Ver solución</summary>
+<p><span class="arithmatex">\(z=e^{i\theta}\)</span>, <span class="arithmatex">\(dz=ie^{i\theta}d\theta\)</span>, <span class="arithmatex">\(\overline{z}=e^{-i\theta}\)</span>.
+<span class="arithmatex">\(\int_0^{2\pi} e^{-i\theta}ie^{i\theta}d\theta = i\int_0^{2\pi} d\theta = 2\pi i\)</span>.</p>
+</details>
+<div class="admonition example">
+<p class="admonition-title">Ejercicio 6: ¿Cuándo no se puede usar Cauchy?</p>
+<p>¿Se puede aplicar Cauchy directo a <span class="arithmatex">\(\oint_C \frac{1}{z} dz\)</span>?</p>
+</div>
+<details>
+<summary>Ver solución</summary>
+<p>No directamente, porque <span class="arithmatex">\(1/z\)</span> no es analítica en <span class="arithmatex">\(z=0\)</span> (tiene una singularidad). Pero se puede usar la fórmula integral de Cauchy, que da <span class="arithmatex">\(2\pi i\)</span>.</p>
+</details>
+<div class="admonition example">
+<p class="admonition-title">Ejercicio 7: <span class="arithmatex">\(\frac{1}{z-1}\)</span></p>
+<p><span class="arithmatex">\(\oint_C \frac{1}{z-1} dz\)</span> con <span class="arithmatex">\(C\)</span> el círculo <span class="arithmatex">\(|z|=2\)</span>.</p>
+</div>
+<details>
+<summary>Ver solución</summary>
+<p><span class="arithmatex">\(f(z)=1\)</span>, <span class="arithmatex">\(z_0=1\)</span> (dentro de <span class="arithmatex">\(|z|=2\)</span>). <span class="arithmatex">\(\oint = 2\pi i \cdot f(1) = 2\pi i\)</span>.</p>
+</details>
+<div class="admonition example">
+<p class="admonition-title">Ejercicio 8: <span class="arithmatex">\(\int_0^1 (1+it)^3 dt\)</span></p>
+<p>Calculá por integración directa.</p>
+</div>
+<details>
+<summary>Ver solución</summary>
+<p><span class="arithmatex">\((1+it)^3 = 1+3it-3t^2-it^3\)</span>. Integrando: <span class="arithmatex">\([t]_0^1+3i[\frac{t^2}{2}]_0^1-3[\frac{t^3}{3}]_0^1-i[\frac{t^4}{4}]_0^1 = 1+\frac32i-1-\frac i4 = \frac54i\)</span>.</p>
+</details>
+<div class="admonition example">
+<p class="admonition-title">Ejercicio 9: <span class="arithmatex">\(\frac{1}{z^2+1}\)</span> con <span class="arithmatex">\(|z|=2\)</span></p>
+<p><span class="arithmatex">\(\oint_C \frac{1}{z^2+1} dz\)</span> con <span class="arithmatex">\(C\)</span> el círculo <span class="arithmatex">\(|z|=2\)</span>.</p>
+</div>
+<details>
+<summary>Ver solución</summary>
+<p>Polos en <span class="arithmatex">\(z=\pm i\)</span> (ambos dentro de <span class="arithmatex">\(|z|=2\)</span>). <span class="arithmatex">\(\text{Res}(i)=\frac1{2i}\)</span>, <span class="arithmatex">\(\text{Res}(-i)=-\frac1{2i}\)</span>. Suma=<span class="arithmatex">\(0\)</span>. <span class="arithmatex">\(\oint = 2\pi i\cdot 0 = 0\)</span>.</p>
+</details>
+<hr />
+<h2 id="resumen-del-tema">Resumen del tema<a class="headerlink" href="#resumen-del-tema" title="Permanent link">&para;</a></h2>
+<ul>
+<li><span class="arithmatex">\(\int_C f(z)dz = \int_a^b f(z(t))z'(t)dt\)</span></li>
+<li><strong>Teorema de Cauchy:</strong> <span class="arithmatex">\(\oint_C f = 0\)</span> si <span class="arithmatex">\(f\)</span> es analítica dentro de <span class="arithmatex">\(C\)</span></li>
+<li><strong>Fórmula integral:</strong> <span class="arithmatex">\(\oint_C \frac{f(z)}{z-z_0}dz = 2\pi i f(z_0)\)</span></li>
+</ul>
+<p><a href="../">Volver al índice</a> | <a href="../tema7_series/">Siguiente: Series &rarr;</a></p>
+            
+          
+        </div>
+      </div>
+    </div>
+    <div class="sphinxsidebar" role="navigation" aria-label="main navigation">
+      <div class="sphinxsidebarwrapper">
+        
+          
+            
+  <h1 class="logo"><a href="../..">Curso de Matemáticas</a></h1>
+
+
+
+  <p class="blurb">Plan de estudio autodidacta de matemáticas en 24 meses</p>
+
+          
+            
+
+
+
+<h3>Table Of Contents</h3>
+
+<nav>
+  
+  
+    <ul>
+    
+      <li><a href="#61-integral-de-linea-en-el-plano-complejo">6.1 Integral de línea en el plano complejo</a></li>
+      <ul>
+    
+  </ul>
+    
+      <li><a href="#62-teorema-de-cauchy">6.2 Teorema de Cauchy</a></li>
+      <ul>
+    
+  </ul>
+    
+      <li><a href="#63-formula-integral-de-cauchy">6.3 Fórmula integral de Cauchy</a></li>
+      <ul>
+    
+  </ul>
+    
+      <li><a href="#64-ejercicios">6.4 Ejercicios</a></li>
+      <ul>
+    
+  </ul>
+    
+      <li><a href="#resumen-del-tema">Resumen del tema</a></li>
+      <ul>
+    
+  </ul>
+    
+  </ul>
+  
+
+  
+</nav>
+          
+            
+          
+            <div id="searchbox" style="display: none;" role="search">
+  <h3>Quick search</h3>
+  <form class="search" action="../../search.html" method="get">
+    <input name="q" type="text">
+    <input value="Go" type="submit">
+  </form>
+  <p class="searchtip" style="font-size: 90%">
+    Enter search terms or a module, class or function name.
+  </p>
+</div>
+<script type="text/javascript">
+  document.getElementById("searchbox").style.display = "block";
+</script>
+          
+        
+      </div>
+    </div>
+    <div class="clearer"></div>
+  </div>
+
+  
+    <div class="footer">
+      
+      
+        
+        Powered by <a href="http://www.mkdocs.org">mkdocs 1.6.1</a>
+        &amp; <a href="https://github.com/iamale/mkdocs-alabaster">mkdocs-alabaster</a>
+      
+    </div>
+  
+
+  <!--
+  MkDocs version      : 1.6.1
+  Docs Build Date UTC : 2026-06-21 01:00:34.102496+00:00
+  -->
+</body>
+</html>

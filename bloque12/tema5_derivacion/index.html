@@ -1,0 +1,252 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+
+    <title>Tema5 derivacion &mdash; Curso de Matemáticas</title>
+
+    <link rel="shortcut icon" href="../../img/favicon.ico">
+    <link rel="stylesheet" href="../../css/alabaster.css" type="text/css">
+    <link rel="stylesheet" href="../../css/alabaster-overrides.css" type="text/css">
+
+    
+      <link href="../../css/custom.css" rel="stylesheet">
+    
+
+    
+      <script src="../../js/mathjax/tex-mml-chtml.js"></script>
+    
+      <script src="../../js/details-mathjax.js"></script>
+    
+      <script src="../../search/main.js"></script>
+    
+
+    
+
+    <meta name="viewport" content="width=device-width, initial-scale=0.9, maximum-scale=0.9">
+
+    
+  
+</head>
+<body>
+
+  <div class="document">
+    <div class="documentwrapper">
+      <div class="bodywrapper">
+        <div class="body" role="main">
+          
+            <p><a href="../">&larr; Volver al índice</a></p>
+<h1 id="tema-5-derivacion-compleja">Tema 5: Derivación compleja<a class="headerlink" href="#tema-5-derivacion-compleja" title="Permanent link">&para;</a></h1>
+<h2 id="51-la-derivada-en-el-plano-complejo">5.1 La derivada en el plano complejo<a class="headerlink" href="#51-la-derivada-en-el-plano-complejo" title="Permanent link">&para;</a></h2>
+<p>La derivada de <span class="arithmatex">\(f(z)\)</span> en <span class="arithmatex">\(z_0\)</span> se define igual que en reales:</p>
+<div class="arithmatex">\[f'(z_0) = \lim_{z\to z_0} \frac{f(z)-f(z_0)}{z-z_0}\]</div>
+<p>Pero hay una diferencia <strong>fundamental</strong>: en reales, el límite se toma por izquierda y por derecha (dos direcciones). En complejo, el límite debe existir para <strong>cualquier</strong> trayectoria hacia <span class="arithmatex">\(z_0\)</span> en el plano complejo. Esto es mucho más restrictivo.</p>
+<hr />
+<h2 id="52-ecuaciones-de-cauchy-riemann">5.2 Ecuaciones de Cauchy-Riemann<a class="headerlink" href="#52-ecuaciones-de-cauchy-riemann" title="Permanent link">&para;</a></h2>
+<p>Para que <span class="arithmatex">\(f(z)=u+iv\)</span> sea <strong>derivable</strong> en un punto, se deben cumplir dos condiciones:</p>
+<div class="arithmatex">\[u_x = v_y \quad \text{y} \quad u_y = -v_x\]</div>
+<p>(Donde <span class="arithmatex">\(u_x = \frac{\partial u}{\partial x}\)</span>, etc.) Estas son las <strong>ecuaciones de Cauchy-Riemann</strong>.</p>
+<p><strong>Ejemplo paso a paso:</strong> <span class="arithmatex">\(f(z)=z^2 = (x^2-y^2) + i(2xy)\)</span>.</p>
+<p><span class="arithmatex">\(u = x^2-y^2\)</span>, <span class="arithmatex">\(v = 2xy\)</span>.</p>
+<ul>
+<li><span class="arithmatex">\(u_x = 2x\)</span>, <span class="arithmatex">\(v_y = 2x\)</span> → <span class="arithmatex">\(u_x = v_y\)</span> ✓</li>
+<li><span class="arithmatex">\(u_y = -2y\)</span>, <span class="arithmatex">\(v_x = 2y\)</span> → <span class="arithmatex">\(u_y = -v_x\)</span> ✓</li>
+</ul>
+<p>Se cumplen en todo <span class="arithmatex">\(\mathbb{C}\)</span>. <span class="arithmatex">\(f(z)=z^2\)</span> es derivable en todo el plano complejo.</p>
+<hr />
+<h2 id="53-funciones-analiticas">5.3 Funciones analíticas<a class="headerlink" href="#53-funciones-analiticas" title="Permanent link">&para;</a></h2>
+<p>Una función es <strong>analítica</strong> (u holomorfa) en una región si es derivable en <strong>todo punto</strong> de esa región. Cuando una función es analítica, su derivada se puede calcular con las <strong>mismas reglas</strong> que en reales:</p>
+<ul>
+<li><span class="arithmatex">\((z^n)' = nz^{n-1}\)</span></li>
+<li><span class="arithmatex">\((e^z)' = e^z\)</span></li>
+<li><span class="arithmatex">\((\sin z)' = \cos z\)</span></li>
+<li><span class="arithmatex">\((\cos z)' = -\sin z\)</span></li>
+</ul>
+<p><strong>Ejemplo de función NO analítica:</strong> <span class="arithmatex">\(f(z)=\overline{z} = x-iy\)</span>.</p>
+<p><span class="arithmatex">\(u=x\)</span>, <span class="arithmatex">\(v=-y\)</span>. <span class="arithmatex">\(u_x=1\)</span>, <span class="arithmatex">\(v_y=-1\)</span>. <span class="arithmatex">\(1\neq -1\)</span>, por lo tanto no cumple Cauchy-Riemann. No es analítica en ningún punto.</p>
+<hr />
+<h2 id="54-ejercicios">5.4 Ejercicios<a class="headerlink" href="#54-ejercicios" title="Permanent link">&para;</a></h2>
+<div class="admonition example">
+<p class="admonition-title">Ejercicio 1: Cauchy-Riemann para <span class="arithmatex">\(z^3\)</span></p>
+<p><span class="arithmatex">\(f(z)=z^3\)</span>. ¿Es analítica?</p>
+</div>
+<details>
+<summary>Ver solución</summary>
+<p><span class="arithmatex">\(z^3 = x^3-3xy^2 + i(3x^2y-y^3)\)</span>. <span class="arithmatex">\(u=x^3-3xy^2\)</span>, <span class="arithmatex">\(v=3x^2y-y^3\)</span>.
+<span class="arithmatex">\(u_x=3x^2-3y^2\)</span>, <span class="arithmatex">\(v_y=3x^2-3y^2\)</span> ✓. <span class="arithmatex">\(u_y=-6xy\)</span>, <span class="arithmatex">\(-v_x=-6xy\)</span> ✓.
+Sí es analítica en todo <span class="arithmatex">\(\mathbb{C}\)</span>.</p>
+</details>
+<div class="admonition example">
+<p class="admonition-title">Ejercicio 2: Función no analítica</p>
+<p><span class="arithmatex">\(f(z)=|z|^2\)</span>. ¿Es analítica?</p>
+</div>
+<details>
+<summary>Ver solución</summary>
+<p><span class="arithmatex">\(|z|^2 = x^2+y^2\)</span>, <span class="arithmatex">\(v=0\)</span>. <span class="arithmatex">\(u_x=2x\)</span>, <span class="arithmatex">\(v_y=0\)</span> → solo si <span class="arithmatex">\(x=0\)</span>. <span class="arithmatex">\(u_y=2y\)</span>, <span class="arithmatex">\(-v_x=0\)</span> → solo si <span class="arithmatex">\(y=0\)</span>.
+Solo cumple en <span class="arithmatex">\((0,0)\)</span>, pero se necesita que cumpla en un entorno. No es analítica.</p>
+</details>
+<div class="admonition example">
+<p class="admonition-title">Ejercicio 3: Derivada de <span class="arithmatex">\(z^2\)</span></p>
+<p>Derivá <span class="arithmatex">\(f(z)=z^2\)</span>.</p>
+</div>
+<details>
+<summary>Ver solución</summary>
+<p><span class="arithmatex">\(f'(z)=2z\)</span> (misma regla que en reales).</p>
+</details>
+<div class="admonition example">
+<p class="admonition-title">Ejercicio 4: Derivada de <span class="arithmatex">\(e^z\)</span></p>
+<p>Derivá <span class="arithmatex">\(f(z)=e^z\)</span>.</p>
+</div>
+<details>
+<summary>Ver solución</summary>
+<p><span class="arithmatex">\(f'(z)=e^z\)</span> (la exponencial es su propia derivada, igual que en reales).</p>
+</details>
+<div class="admonition example">
+<p class="admonition-title">Ejercicio 5: Derivada de <span class="arithmatex">\(\sin z\)</span></p>
+<p>Derivá <span class="arithmatex">\(f(z)=\sin z\)</span>.</p>
+</div>
+<details>
+<summary>Ver solución</summary>
+<p><span class="arithmatex">\(f'(z)=\cos z\)</span> (igual que en reales).</p>
+</details>
+<div class="admonition example">
+<p class="admonition-title">Ejercicio 6: <span class="arithmatex">\(1/z\)</span> analítica</p>
+<p><span class="arithmatex">\(f(z)=1/z\)</span> es analítica excepto en <span class="arithmatex">\(z=0\)</span>. Verificá que su derivada es <span class="arithmatex">\(-1/z^2\)</span>.</p>
+</div>
+<details>
+<summary>Ver solución</summary>
+<p>Para <span class="arithmatex">\(z\neq0\)</span>, <span class="arithmatex">\(1/z\)</span> cumple Cauchy-Riemann. Y <span class="arithmatex">\(\frac{d}{dz}[1/z] = -1/z^2\)</span> (regla de potencia con <span class="arithmatex">\(n=-1\)</span>).</p>
+</details>
+<div class="admonition example">
+<p class="admonition-title">Ejercicio 7: <span class="arithmatex">\(f(z)=\overline{z}\)</span> no analítica</p>
+<p>Verificá que <span class="arithmatex">\(f(z)=\overline{z}\)</span> no cumple Cauchy-Riemann.</p>
+</div>
+<details>
+<summary>Ver solución</summary>
+<p><span class="arithmatex">\(f(z)=x-iy\)</span>, <span class="arithmatex">\(u=x\)</span>, <span class="arithmatex">\(v=-y\)</span>. <span class="arithmatex">\(u_x=1\)</span>, <span class="arithmatex">\(v_y=-1\)</span>. <span class="arithmatex">\(1\neq-1\)</span> → no cumple la primera ecuación C-R. No es analítica.</p>
+</details>
+<div class="admonition example">
+<p class="admonition-title">Ejercicio 8: Derivada de <span class="arithmatex">\(z^5\)</span></p>
+<p>Derivá <span class="arithmatex">\(f(z)=z^5\)</span>.</p>
+</div>
+<details>
+<summary>Ver solución</summary>
+<p><span class="arithmatex">\(f'(z)=5z^4\)</span> (regla de potencia).</p>
+</details>
+<div class="admonition example">
+<p class="admonition-title">Ejercicio 9: Derivada de <span class="arithmatex">\(\cos z\)</span></p>
+<p>Derivá <span class="arithmatex">\(f(z)=\cos z\)</span>.</p>
+</div>
+<details>
+<summary>Ver solución</summary>
+<p><span class="arithmatex">\(f'(z)=-\sin z\)</span> (igual que en reales).</p>
+</details>
+<hr />
+<h2 id="resumen-del-tema">Resumen del tema<a class="headerlink" href="#resumen-del-tema" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Derivada:</strong> <span class="arithmatex">\(\lim_{z\to z_0}\frac{f(z)-f(z_0)}{z-z_0}\)</span> (debe existir para toda trayectoria)</li>
+<li><strong>Cauchy-Riemann:</strong> <span class="arithmatex">\(u_x=v_y\)</span>, <span class="arithmatex">\(u_y=-v_x\)</span></li>
+<li>Si cumple C-R en una región → <span class="arithmatex">\(f\)</span> es <strong>analítica</strong> ahí</li>
+<li>Las reglas de derivación son las mismas que en reales</li>
+</ul>
+<p><a href="../">Volver al índice</a> | <a href="../tema6_integracion/">Siguiente: Integración &rarr;</a></p>
+            
+          
+        </div>
+      </div>
+    </div>
+    <div class="sphinxsidebar" role="navigation" aria-label="main navigation">
+      <div class="sphinxsidebarwrapper">
+        
+          
+            
+  <h1 class="logo"><a href="../..">Curso de Matemáticas</a></h1>
+
+
+
+  <p class="blurb">Plan de estudio autodidacta de matemáticas en 24 meses</p>
+
+          
+            
+
+
+
+<h3>Table Of Contents</h3>
+
+<nav>
+  
+  
+    <ul>
+    
+      <li><a href="#51-la-derivada-en-el-plano-complejo">5.1 La derivada en el plano complejo</a></li>
+      <ul>
+    
+  </ul>
+    
+      <li><a href="#52-ecuaciones-de-cauchy-riemann">5.2 Ecuaciones de Cauchy-Riemann</a></li>
+      <ul>
+    
+  </ul>
+    
+      <li><a href="#53-funciones-analiticas">5.3 Funciones analíticas</a></li>
+      <ul>
+    
+  </ul>
+    
+      <li><a href="#54-ejercicios">5.4 Ejercicios</a></li>
+      <ul>
+    
+  </ul>
+    
+      <li><a href="#resumen-del-tema">Resumen del tema</a></li>
+      <ul>
+    
+  </ul>
+    
+  </ul>
+  
+
+  
+</nav>
+          
+            
+          
+            <div id="searchbox" style="display: none;" role="search">
+  <h3>Quick search</h3>
+  <form class="search" action="../../search.html" method="get">
+    <input name="q" type="text">
+    <input value="Go" type="submit">
+  </form>
+  <p class="searchtip" style="font-size: 90%">
+    Enter search terms or a module, class or function name.
+  </p>
+</div>
+<script type="text/javascript">
+  document.getElementById("searchbox").style.display = "block";
+</script>
+          
+        
+      </div>
+    </div>
+    <div class="clearer"></div>
+  </div>
+
+  
+    <div class="footer">
+      
+      
+        
+        Powered by <a href="http://www.mkdocs.org">mkdocs 1.6.1</a>
+        &amp; <a href="https://github.com/iamale/mkdocs-alabaster">mkdocs-alabaster</a>
+      
+    </div>
+  
+
+  <!--
+  MkDocs version      : 1.6.1
+  Docs Build Date UTC : 2026-06-21 01:00:34.100879+00:00
+  -->
+</body>
+</html>
